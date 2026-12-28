@@ -698,6 +698,186 @@ body{background-color:transparent!important;background-image:none!important}
 }
 @media (prefers-reduced-motion:reduce){.wall-item,.wall-btn{transition:none!important}}
 </style>
+<style id="theme-v3">
+/* ===== v5 去模板化：纸面 + 墨线 + 单一强调色，去掉毛玻璃堆砌 / 彩色装饰 / 便签贴纸 ===== */
+:root{
+  --orange:#d2552c; --orange-soft:#f7e7df; --ink:#1b282c;
+  --teal:#2c6e5c; --teal-soft:#e3efe9; --muted:#68706b; --line:#d8d0bf;
+}
+
+/* 顶栏：实纸底 + 下划线式页签 */
+.topbar{background:rgba(249,246,239,.96)!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+.brand-mark{border-radius:8px!important;font-family:var(--sans)!important;font-weight:800!important;font-size:18px!important}
+.brand-mark::after{border-radius:2px!important;width:8px!important;height:8px!important;right:-2px!important;top:-2px!important}
+.brand-text span{letter-spacing:.02em!important;color:#8a8f86!important;font-size:10.5px!important}
+.top-nav{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;gap:2px!important;align-self:stretch!important}
+.top-nav button{background:transparent!important;border:0!important;border-radius:0!important;padding:9px 12px!important;color:var(--muted)!important;font-weight:600!important;box-shadow:none!important;border-bottom:2px solid transparent!important;position:relative;top:1px}
+.top-nav button:hover{color:var(--ink)!important}
+.top-nav button.active{background:transparent!important;color:var(--ink)!important;font-weight:800!important;border-bottom-color:var(--ink)!important;box-shadow:none!important}
+.wall-btn{border-radius:5px!important;border:1px solid var(--line)!important;background:transparent!important;color:var(--ink)!important;font-weight:600!important;padding:6px 11px!important;margin-left:2px!important}
+.wall-btn:hover{border-color:var(--ink)!important;transform:none!important}
+.wall-btn i{display:none!important}
+
+/* 首页：去掉彩虹条 / { } 水印 / 荧光笔高亮 / 旋转便签 */
+.hero{background:rgba(253,250,244,.86)!important;border:1px solid rgba(27,40,44,.16)!important;border-radius:10px!important;box-shadow:0 1px 0 rgba(27,40,44,.04)!important;padding:clamp(22px,3.4vw,36px)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important}
+.hero::before,.hero::after,.chapter-head::after,.view-head::after,.exam-hero::after,.exam-hero::before,.note-card::before{content:none!important;display:none!important}
+.hero-grid{grid-template-columns:minmax(0,1.4fr) minmax(280px,.6fr)!important;gap:34px!important;align-items:start!important}
+.hero-kicker{display:block!important;font-family:var(--sans)!important;font-size:12px!important;font-weight:600!important;letter-spacing:.02em!important;color:var(--muted)!important;margin:0 0 10px!important;text-transform:none!important}
+.hero-kicker::before{content:none!important;display:none!important}
+.hero h1{font-size:clamp(28px,3.4vw,42px)!important;font-weight:900!important;letter-spacing:-.01em!important;line-height:1.2!important;margin:0 0 12px!important}
+.hero h1 em{color:inherit!important}
+.hero h1 em::after{content:none!important;display:none!important}
+.hero p.lead{font-size:14px!important;line-height:1.85!important;max-width:620px!important}
+.hero-actions{gap:8px!important;margin-top:18px!important}
+.hero-btn{border-radius:5px!important;padding:9px 16px!important;font-weight:700!important;box-shadow:none!important}
+.hero-btn:hover{transform:none!important;box-shadow:none!important}
+.hero-btn.primary{border-color:var(--ink)!important;background:var(--ink)!important;color:#fff!important}
+.hero-btn.primary:hover{background:#2c3e43!important}
+.hero-btn.ghost{background:transparent!important;border-color:var(--ink)!important;color:var(--ink)!important}
+.hero-btn.ghost:hover{background:rgba(27,40,44,.06)!important}
+.hero-source{margin-top:14px!important;font-size:11.5px!important;color:#7c8179!important}
+.hero-side{gap:16px!important}
+.note-card{background:transparent!important;border:0!important;border-top:1px solid rgba(27,40,44,.16)!important;border-radius:0!important;box-shadow:none!important;padding:14px 0 0!important;transform:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.note-title{font-family:var(--sans)!important;font-size:12px!important;font-weight:800!important;letter-spacing:.08em!important;color:var(--ink)!important;margin-bottom:8px!important}
+.note-steps{margin:0!important;padding:0!important;list-style:none!important;counter-reset:ns!important;display:flex!important;flex-direction:column!important;gap:7px!important}
+.note-steps li{counter-increment:ns!important;position:relative!important;padding-left:22px!important;font-size:12.5px!important;line-height:1.7!important;color:#4d5855!important}
+.note-steps li::before{content:counter(ns)!important;position:absolute!important;left:0!important;top:.22em!important;width:15px!important;height:15px!important;border:1px solid rgba(27,40,44,.4)!important;border-radius:3px!important;font-family:var(--mono)!important;font-size:9.5px!important;line-height:13px!important;text-align:center!important;color:var(--ink)!important}
+.note-steps b{color:var(--ink)!important;font-weight:700!important}
+.hero-stats{grid-template-columns:repeat(3,1fr)!important;gap:0 14px!important}
+.hstat{background:transparent!important;border:0!important;border-top:1px solid rgba(27,40,44,.16)!important;border-radius:0!important;padding:9px 0 2px!important;gap:0!important}
+.hstat b{font-family:var(--mono)!important;font-size:17px!important;font-weight:700!important;color:var(--ink)!important}
+.hstat span{font-size:10.5px!important;color:var(--muted)!important}
+
+/* 分集地图 / 跳跃台 / 工具条：入口级薄玻璃，圆角收平 */
+.ep-map{background:rgba(251,248,241,.9)!important;border:1px solid var(--line)!important;border-radius:8px!important;box-shadow:none!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important}
+.jumpdeck{background:rgba(251,248,241,.94)!important;border:1px solid var(--line)!important;border-radius:8px!important;box-shadow:0 1px 0 rgba(27,40,44,.04)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important}
+.jump-label{border-radius:4px!important;font-size:10px!important;padding:3px 7px!important}
+.jump-label.sec-label{background:transparent!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px rgba(27,40,44,.35)!important}
+.jbtn{border-radius:5px!important;padding:5px 10px!important;font-weight:600!important;background:rgba(255,255,255,.7)!important}
+.jbtn:hover{transform:none!important;border-color:#a9a08f!important;color:var(--ink)!important}
+.jbtn.active,.jbtn.sec.active{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important;box-shadow:none!important}
+.jump-toggle{border-radius:5px!important;background:transparent!important}
+.jump-toggle:hover{border-color:var(--ink)!important}
+.view-tools{background:rgba(251,248,241,.92)!important;border:1px solid var(--line)!important;border-radius:8px!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important}
+.pill-btn{border-radius:5px!important;padding:6px 11px!important;font-weight:600!important;background:transparent!important;color:var(--muted)!important}
+.pill-btn:hover{border-color:var(--ink)!important;color:var(--ink)!important;transform:none!important}
+.pill-btn.active,.pill-btn.dark{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.know-search input{border-radius:6px!important;background:#fffdf8!important;padding:8px 12px 8px 32px!important}
+.know-search input:focus{border-color:var(--ink)!important;box-shadow:none!important}
+.know-search::before{content:""!important;left:13px!important;top:50%!important;width:13px!important;height:13px!important;transform:translateY(-50%)!important;font-size:0!important;line-height:0!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2368706b' stroke-width='1.6'%3E%3Ccircle cx='7' cy='7' r='4.6'/%3E%3Cpath d='M10.6 10.6L14 14'/%3E%3C/svg%3E") center/contain no-repeat!important}
+.know-search-results{border-radius:8px!important;box-shadow:0 10px 26px rgba(27,40,44,.14)!important}
+.ks-item:hover{background:#f6f2e8!important}
+.ks-tag{border-radius:3px!important;background:#ece5d6!important}
+
+/* 统一面板：实纸底、1px 墨线、8–10px 小圆角，列表区不再毛玻璃 */
+.sec,.prob-card,.exam-card,.view-head,.exam-hero,.chapter-head,.prob-chapter-head,.exam-topic-head{
+  border-radius:10px!important;border:1px solid var(--line)!important;background:rgba(255,253,247,.95)!important;
+  box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+.chapter-head,.prob-chapter-head,.exam-topic-head{border-left:3px solid var(--ink)!important}
+.prob-card,.exam-card,.sec{border-radius:8px!important}
+.chapter-num{background:transparent!important;color:var(--orange)!important;font-family:var(--serif)!important;font-size:26px!important;font-weight:900!important;padding:0!important;border-radius:0!important;min-width:34px!important;line-height:1.1!important}
+.chapter-meta{gap:5px 10px!important}
+.chapter-meta span{background:transparent!important;border-radius:0!important;padding:0!important;color:var(--muted)!important;font-weight:600!important;font-size:11px!important}
+.chapter-meta span.tag{background:transparent!important;color:var(--orange)!important;font-weight:700!important}
+.chapter-toggle,.chapter-jump,.ep-link,.sec-learn,.sec-jump,.prob-master,.ans-toggle,.exam-retry,.exam-next-q,.topic-jump,.exam-jump{border-radius:5px!important}
+.chapter-toggle,.chapter-jump,.ep-link,.sec-learn,.sec-jump,.prob-master,.ans-toggle,.topic-jump,.exam-jump,.exam-retry{background:transparent!important}
+.exam-next-q{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.exam-next-q:hover{background:var(--orange)!important;border-color:var(--orange)!important;color:#fff!important}
+.chapter-toggle:hover,.chapter-jump:hover,.sec-learn:hover,.sec-jump:hover,.ep-link:hover,.ans-toggle:hover,.prob-master:hover,.topic-jump:hover,.exam-jump:hover,.exam-retry:hover,.exam-next-q:hover,.exam-opt:hover:not(:disabled){transform:none!important;box-shadow:none!important}
+.chapter-jump:hover,.sec-jump:hover,.topic-jump:hover,.exam-jump:hover{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.sec-head{border-bottom:1px solid #e7dfd0!important}
+.sec-no{background:transparent!important;color:var(--orange)!important;border-radius:0!important;padding:0!important;font-size:11.5px!important}
+.sec-head h3{font-weight:800!important}
+.sec-learn.learned,.prob-master.mastered{background:var(--teal)!important;border-color:var(--teal)!important;color:#fff!important}
+.sec.learned,.prob-card.mastered,.exam-card.correct{background:#f8fbf9!important;border-color:rgba(44,110,92,.38)!important}
+.exam-card.wrong{background:#fdf7f4!important;border-color:rgba(210,85,44,.4)!important}
+.sec.learned::before,.prob-card.mastered::before{width:3px!important;border-radius:0!important;background:var(--teal)!important}
+.core-list li::before{content:""!important;left:1px!important;top:.82em!important;width:4px!important;height:4px!important;border-radius:50%!important;background:var(--orange)!important;font-size:0!important;line-height:0!important}
+.sec.flash{animation:none!important;box-shadow:0 0 0 2px rgba(210,85,44,.3)!important}
+.prob-card.focus-flash,.exam-card.focus-flash{box-shadow:0 0 0 2px rgba(210,85,44,.32)!important}
+.prob-card:hover,.exam-card:hover{border-color:#b9ae99!important;box-shadow:none!important}
+.prob-type,.exam-badge{border-radius:3px!important;padding:2px 7px!important}
+.prob-id{color:#8d8779!important}
+.prob-chapter-head .pno{border-radius:4px!important}
+.code-box{border-radius:8px!important}
+.code-bar{padding:6px 12px!important}
+.code-bar .dots{display:none!important}
+.code-copy{border-radius:4px!important}
+.pitfalls{border-radius:6px!important;background:#faf4e6!important;border:1px solid #eadcbb!important}
+.answer,.exam-feedback{border-radius:0 6px 6px 0!important}
+
+/* 题目区 / 真题区 */
+.view-head{padding:18px 20px!important}
+.view-head-kicker{font-family:var(--sans)!important;font-size:12px!important;letter-spacing:.03em!important;color:var(--orange)!important;font-weight:700!important;margin-bottom:5px!important}
+.progress-mini{background:transparent!important;border:0!important;border-left:1px solid var(--line)!important;border-radius:0!important;padding:2px 0 2px 16px!important}
+.pm-bar{height:6px!important;background:#e6dfd0!important}
+.pm-bar i{background:var(--teal)!important}
+.exam-hero{display:grid!important;grid-template-columns:minmax(0,1.35fr) minmax(250px,.65fr)!important;gap:22px!important;align-items:center!important;padding:clamp(18px,2.6vw,26px)!important}
+.exam-paper{padding-right:0!important}
+.exam-stamp{display:none!important}
+.exam-hero-kicker{font-family:var(--sans)!important;font-size:12px!important;letter-spacing:.02em!important;color:var(--muted)!important;font-weight:600!important;margin-bottom:6px!important}
+.exam-hero h2{font-size:clamp(22px,2.8vw,30px)!important}
+.exam-paper-meta{gap:4px 10px!important}
+.exam-paper-meta span{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;color:var(--muted)!important;font-weight:600!important;font-size:11.5px!important}
+.exam-paper-meta span+span::before{content:"·";margin-right:10px;color:#b3aa98}
+.exam-progress{background:rgba(246,242,232,.92)!important;border:1px solid var(--line)!important;color:var(--ink)!important;border-radius:8px!important;box-shadow:none!important;padding:14px 16px!important}
+.exam-progress-top{color:var(--muted)!important;font-size:12px!important}
+.exam-progress-top b{color:var(--ink)!important;font-size:17px!important}
+.exam-bar{height:6px!important;background:#e4dccb!important;margin:9px 0 8px!important}
+.exam-bar i{background:var(--orange)!important}
+.exam-progress-meta{color:var(--muted)!important;font-size:11.5px!important}
+.exam-next-btn{background:var(--ink)!important;color:#fff!important;border-radius:5px!important;font-weight:700!important;padding:8px 12px!important}
+.exam-next-btn:hover{background:var(--orange)!important;color:#fff!important}
+.exam-filter-wrap{background:rgba(251,248,241,.94)!important;border:1px solid var(--line)!important;border-radius:8px!important;box-shadow:0 1px 0 rgba(27,40,44,.04)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important}
+.exam-filter{border-radius:5px!important;background:transparent!important;font-weight:600!important}
+.exam-filter:hover{border-color:var(--ink)!important;color:var(--ink)!important}
+.exam-filter.active{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.exam-topic-kicker{font-family:var(--sans)!important;font-size:11px!important;letter-spacing:.02em!important;color:var(--muted)!important;font-weight:600!important}
+.exam-opt{border-radius:6px!important;background:#fffdf9!important}
+.exam-opt:hover:not(:disabled){border-color:#b9ae99!important}
+.exam-opt .opt-key{border-radius:4px!important}
+.exam-opt.correct{background:#f1f8f5!important;border-color:#7fb3a5!important;color:#0b4f41!important}
+.exam-opt.correct .opt-key{background:var(--teal)!important}
+.exam-opt.wrong{background:#fdf3ee!important;border-color:#dd9a85!important;color:#8f3a22!important}
+.exam-code{border-radius:6px!important}
+.empty-probs,.exam-empty{border-radius:8px!important}
+
+/* 弹层与浮钮 */
+.wall-panel{background:#fffdf8!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:1px solid var(--line)!important;border-radius:10px!important;box-shadow:0 12px 30px rgba(27,40,44,.18)!important}
+.wall-close{border-radius:5px!important;background:transparent!important}
+.wall-close:hover{border-color:var(--ink)!important}
+.wall-auto{border-radius:6px!important;background:#fbf8f1!important;border:1px solid var(--line)!important}
+.wall-auto:hover{border-color:var(--ink)!important}
+.wall-auto.active{border-style:solid!important;border-color:var(--ink)!important;background:#f1ecdf!important;color:var(--ink)!important}
+.wall-item{border-radius:6px!important}
+.wall-item:hover{transform:none!important;box-shadow:none!important}
+.wall-item.active{border-color:var(--ink)!important;box-shadow:none!important}
+.back-top{border-radius:8px!important;border-color:var(--ink)!important;background:var(--ink)!important;box-shadow:none!important}
+.back-top:hover{background:var(--orange)!important;border-color:var(--orange)!important}
+.toast{border-radius:6px!important;background:var(--ink)!important}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr!important;gap:22px!important}
+  .hero-stats{grid-template-columns:repeat(6,1fr)!important}
+}
+@media (max-width:960px){
+  .hero-stats{grid-template-columns:repeat(3,1fr)!important}
+  .exam-hero{grid-template-columns:1fr!important}
+}
+@media (max-width:720px){
+  .hero{padding:20px 16px!important}
+  .hero h1{font-size:26px!important}
+  .hero-stats{grid-template-columns:1fr 1fr!important;gap:0 12px!important}
+  .progress-mini{border-left:0!important;border-top:1px solid var(--line)!important;padding:12px 0 0!important}
+  .top-nav button{padding:7px 9px!important;font-size:12.5px!important}
+  .wall-btn{padding:6px 9px!important}
+}
+@media (max-width:520px){
+  .hero-actions{flex-direction:column!important}
+  .hero-actions .hero-btn{flex:none!important;width:100%!important;justify-content:center!important}
+}
+</style>
 </head>
 <body>
 <div class="wall-layer" id="wallLayer" aria-hidden="true"></div>
@@ -705,7 +885,7 @@ body{background-color:transparent!important;background-image:none!important}
   <div class="topbar-in">
     <div class="brand">
       <div class="brand-mark">C</div>
-      <div class="brand-text"><strong>鹏哥 C 语言 2026 · 陪学手册</strong><span>KNOWLEDGE × PRACTICE · 200 EPISODES</span></div>
+      <div class="brand-text"><strong>鹏哥 C 语言 2026 · 陪学手册</strong><span>200 集 · 配套笔记</span></div>
     </div>
     <span class="top-count" id="topCount"></span>
     <button type="button" class="wall-btn" id="wallBtn" aria-expanded="false" aria-controls="wallPanel"><i></i>壁纸</button>
@@ -718,7 +898,7 @@ body{background-color:transparent!important;background-image:none!important}
 </header>
 
 <div class="wall-panel" id="wallPanel" role="dialog" aria-label="切换背景壁纸">
-  <div class="wall-panel-head"><span>选一张壁纸</span><button type="button" class="wall-close" id="wallClose" aria-label="关闭壁纸面板">✕</button></div>
+  <div class="wall-panel-head"><span>选一张壁纸</span><button type="button" class="wall-close" id="wallClose" aria-label="关闭壁纸面板">×</button></div>
   <button type="button" class="wall-auto" data-wall-pick="auto"><span>跟随页面</span><small>知识区 · 黄昏海边 / 题目区 · 橙色心动 / 真题区 · 苍蓝人偶</small></button>
   <div class="wall-grid">
     <button type="button" class="wall-item" data-wall-pick="snail"><img src="assets/bg/bg-snail-t.webp" alt="" loading="lazy"><span>黄昏海边</span></button>
@@ -734,8 +914,8 @@ body{background-color:transparent!important;background-image:none!important}
   <section class="hero" id="hero">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="hero-kicker">鹏哥 C 语言 200 集 · 配套陪学笔记</p>
-        <h1>课很长，先把这张<em>地图</em>收好。</h1>
+        <p class="hero-kicker">鹏哥 C 语言 200 集 · 期末复习用</p>
+        <h1>鹏哥 C 语言 2026<br>陪学手册</h1>
         <p class="lead">按鹏哥 200 集整理的复习手册：知识区只留结论、代码和易错点；题目区先自己做再看答案；真题区把重邮期末题按考点排好，点选项就能判分。哪里不会点哪里，进度会自动记住。</p>
         <div class="hero-actions">
           <button type="button" class="hero-btn primary" id="resumeBtn">从第 1 章开始</button>
@@ -748,9 +928,12 @@ body{background-color:transparent!important;background-image:none!important}
       </div>
       <div class="hero-side">
         <div class="note-card">
-          <div class="note-title">陪学备注</div>
-          <p>别从头看到尾。先看知识区的结论，再去题目区练手，最后拿真题区查漏。答错的题会自动收进错题本。</p>
-          <div class="note-sign">— 给期末前的你</div>
+          <div class="note-title">使用顺序</div>
+          <ol class="note-steps">
+            <li><b>知识区</b>：先看每节结论、代码和易错点，没懂再点 B 站对应集数。</li>
+            <li><b>题目区</b>：先自己做，再点开答案对照，做完标“已掌握”。</li>
+            <li><b>真题区</b>：按考点刷重邮期末题，答错自动收进错题。</li>
+          </ol>
         </div>
         <div class="hero-stats">
           <div class="hstat"><b>200</b><span>课程分集</span></div>
@@ -6017,7 +6200,7 @@ function renderSection(sec){
     </div>
     <ul class="core-list">${sec.core.map(x => `<li>${fmt(x)}</li>`).join("")}</ul>
     ${sec.code ? `<div class="code-box"><div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span>${esc(sec.codeTitle||"C")}</span><button type="button" class="code-copy" data-copy-code>复制代码</button></div><pre><code>${esc(sec.code)}</code></pre></div>` : ""}
-    ${sec.pitfalls && sec.pitfalls.length ? `<div class="pitfalls"><div class="pitfalls-title">⚠ 易错点</div><ul>${sec.pitfalls.map(x => `<li>${fmt(x)}</li>`).join("")}</ul></div>` : ""}
+    ${sec.pitfalls && sec.pitfalls.length ? `<div class="pitfalls"><div class="pitfalls-title">易错点</div><ul>${sec.pitfalls.map(x => `<li>${fmt(x)}</li>`).join("")}</ul></div>` : ""}
   </article>`;
 }
 function renderKnowledge(){
@@ -6074,7 +6257,7 @@ function renderProblems(){
   const masteredCount = all.filter(p => masteredProbs.has(p.pid)).length;
   const pct = all.length ? (masteredCount / all.length * 100).toFixed(1) : "0";
   const head = `<section class="view-head">
-    <div class="view-head-kicker">PRACTICE · 配套题目</div>
+    <div class="view-head-kicker">配套题目</div>
     <div class="view-head-row">
       <div class="view-head-copy">
         <h2>先自己写，再点开答案。</h2>
@@ -6322,11 +6505,10 @@ function renderExam(){
   view.innerHTML = `
     <section class="exam-hero">
       <div class="exam-paper">
-        <div class="exam-stamp">2021<br>—2025</div>
         <p class="exam-hero-kicker">重庆邮电大学 · C语言程序设计（A1040040）· 非计算机专业</p>
         <h2>历年真题，按考点刷。</h2>
         <p>题目取自 2021–2025 学年 A/B 卷，按考点排成选择题。点选项立即判分并展开解析；不会的题可以一键跳回知识区对应小节。</p>
-        <div class="exam-paper-meta"><span>9 份期末卷</span><span>${EXAM_QUESTIONS.length} 道选择题</span><span>${EXAM_TOPICS.length} 个考点</span><span>进度只存本机</span></div>
+        <div class="exam-paper-meta"><span>2021–2025 学年 A/B 卷</span><span>9 份期末卷</span><span>${EXAM_QUESTIONS.length} 道选择题</span><span>${EXAM_TOPICS.length} 个考点</span><span>进度只存本机</span></div>
       </div>
       <div class="exam-progress">
         <div class="exam-progress-top"><span>刷题进度</span><b id="examProgressText">0 / ${EXAM_QUESTIONS.length}</b></div>
