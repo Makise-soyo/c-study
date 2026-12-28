@@ -843,6 +843,15 @@ body{background-color:transparent!important;background-image:none!important}
 .exam-code{border-radius:6px!important}
 .empty-probs,.exam-empty{border-radius:8px!important}
 
+/* 题目区：一道一行 + 玻璃虚化透出壁纸 */
+.prob-list{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;align-items:start!important}
+.prob-card{background:rgba(253,250,244,.62)!important;backdrop-filter:blur(16px) saturate(1.12)!important;-webkit-backdrop-filter:blur(16px) saturate(1.12)!important;border-color:rgba(255,255,255,.55)!important;padding:15px 18px!important}
+.prob-card:hover{background:rgba(253,250,244,.68)!important;border-color:rgba(255,255,255,.85)!important}
+.prob-card.mastered{background:rgba(242,251,247,.64)!important;border-color:rgba(120,170,155,.55)!important}
+.prob-card .answer{background:rgba(240,250,246,.76)!important}
+#problemsView .view-head{background:rgba(253,250,244,.74)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important}
+.prob-chapter-head{background:rgba(253,250,244,.8)!important;backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important}
+
 /* 弹层与浮钮 */
 .wall-panel{background:#fffdf8!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:1px solid var(--line)!important;border-radius:10px!important;box-shadow:0 12px 30px rgba(27,40,44,.18)!important}
 .wall-close{border-radius:5px!important;background:transparent!important}
