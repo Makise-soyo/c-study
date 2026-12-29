@@ -1089,6 +1089,15 @@ html.mygo-stage .pg-group-head{padding:2px 4px 0}
   #knowledgeView .core-list li{font-size:13.5px!important}
   #knowledgeView .sec-why p{font-size:13px;padding:9px 11px 9px 13px}
 }
+
+/* ===== 顶部「高数」切换入口：与纸白导航一致的细线页签 ===== */
+.top-nav .nav-math{display:inline-flex;align-items:center;padding:9px 12px 9px 14px!important;margin-left:4px;border-left:1px solid var(--line);border-bottom:2px solid transparent;font-size:13px;font-weight:700;color:var(--k-teal,#0c8a7a)!important;text-decoration:none;white-space:nowrap;position:relative;top:1px;transition:.18s}
+.top-nav .nav-math:hover{color:var(--ink)!important;border-bottom-color:var(--k-teal,#0c8a7a)!important}
+html.mygo-stage .top-nav .nav-math{color:#9bd7ff!important;border-left-color:rgba(255,255,255,.18)!important}
+html.mygo-stage .top-nav .nav-math:hover{color:#fff!important;border-bottom-color:#6FB7FF!important}
+@media (max-width:720px){
+  .top-nav .nav-math{padding:7px 9px 7px 11px!important;margin-left:2px;font-size:12.5px!important}
+}
 </style>
 </head>
 <body>
@@ -1105,6 +1114,7 @@ html.mygo-stage .pg-group-head{padding:2px 4px 0}
       <button type="button" id="navKnowledge" class="active">知识区</button>
       <button type="button" id="navProblems">题目区</button>
       <button type="button" id="navExam">真题区</button>
+      <a class="nav-math" href="gaoshu/" title="切换到高等数学学习站">高数</a>
     </nav>
   </div>
 </header>
