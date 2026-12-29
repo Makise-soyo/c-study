@@ -1,0 +1,30 @@
+name: ingest-index-once
+on:
+  push:
+    paths:
+      - '.github/workflows/ingest-index-once.yml'
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and extract
+        run: |
+          for i in 1 2 3 4 5; do
+            curl -fsSL --max-time 120 -o /tmp/site.tar.gz "https://aka.doubaocdn.com/s/dz8tWAiTMo" && break
+            echo "retry $i"; sleep 5
+          done
+          tar -tzf /tmp/site.tar.gz
+          tar -xzf /tmp/site.tar.gz -C .
+          ls -l index.html
+          test $(stat -c%s index.html) -gt 500000
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "优化真题区做题体验：键盘作答、已会标记、筛选与复制代码"
+          git push
