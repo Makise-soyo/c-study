@@ -1,0 +1,27 @@
+name: sync-mygo-stage
+on:
+  push:
+    paths:
+      - '.github/workflows/mygo-stage-sync.yml'
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply bundle
+        run: |
+          set -e
+          curl -fL -o /tmp/bundle.tar.gz "https://aka.doubaocdn.com/s/xwx3U1THQz"
+          tar -xzf /tmp/bundle.tar.gz
+          grep -q "mygo-stage.css" gaoshu/index.html
+          grep -q "全站统一 MyGO" index.html
+          test -f gaoshu/mygo-stage.css
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html gaoshu/index.html gaoshu/mygo-stage.css
+          git commit -m "Unify C and calculus sites with MyGO blue-hour stage"
+          git push origin HEAD:main
