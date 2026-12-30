@@ -1,0 +1,329 @@
+/* ===== 全站统一 MyGO 蓝调时刻舞台（程序阅读题同款）：深海蓝玻璃 + 整屏插画 + 发丝线 ===== */
+:root{
+  --blue:#6FB7FF!important;--light:rgba(111,183,255,.14)!important;--line:rgba(180,214,242,.15)!important;
+  --ink:#F1F7FE!important;--muted:rgba(200,220,238,.60)!important;
+  --paper:transparent!important;--paper-2:rgba(9,25,43,.68)!important;--paper-3:rgba(255,255,255,.05)!important;
+  --accent:#6FB7FF!important;--accent-deep:#7CC4F2!important;--sidebar-bg:rgba(7,20,34,.78)!important;
+  --my-blue:#6FB7FF;--my-pink:#E86C9C;--my-solid:#7CC4F2;--my-solid-fg:#06131D;
+  --my-ink1:#F1F7FE;--my-ink2:rgba(226,239,251,.80);--my-ink3:rgba(200,220,238,.60);
+}
+html{background:#071422!important}
+body{
+  background:linear-gradient(180deg,rgba(8,25,45,.26) 0px,rgba(8,24,43,.48) 180px,rgba(6,18,34,.72) 420px,rgba(5,14,28,.84) 100%),url("../assets/bg/bg-azure.webp") center 34%/cover fixed no-repeat!important;
+  background-color:#071422!important;color:#F1F7FE!important;
+}
+::selection{background:rgba(111,183,255,.35)!important;color:#fff!important}
+.skip{background:#0b1f33!important;color:#F1F7FE!important}
+
+/* 侧栏 */
+#sidebar{background:rgba(7,20,34,.78)!important;border-right:1px solid rgba(180,214,242,.15)!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important;color:#F1F7FE!important;box-shadow:none!important}
+.brand-symbol{background:#7CC4F2!important;border:0!important;color:#06131D!important;border-radius:12px!important;font-style:normal!important;font-family:Georgia,serif!important}
+.brand-symbol:after{display:none!important}
+.brand-name{color:#F1F7FE!important}
+.brand-sub{color:rgba(200,220,238,.60)!important}
+.nav-label{color:rgba(200,220,238,.60)!important}
+.nav a{color:rgba(226,239,251,.80)!important;border-left:2px solid transparent!important;border-radius:8px!important}
+.nav a:hover{background:rgba(255,255,255,.07)!important;color:#fff!important}
+.nav a.active{background:rgba(111,183,255,.16)!important;color:#F1F7FE!important;border-left-color:#6FB7FF!important;font-weight:600!important}
+.nav a.active .icon{stroke:#6FB7FF!important}
+.nav a .badge{background:#E86C9C!important;color:#06131D!important}
+.sidebar-divider{background:rgba(180,214,242,.15)!important}
+.side-course a{color:rgba(226,239,251,.72)!important}
+.side-course a:hover{color:#fff!important}
+.side-course i{background:#6FB7FF!important}
+.side-course i.green{background:#E86C9C!important}
+.sidebar-bottom{border-top-color:rgba(180,214,242,.15)!important}
+.side-progress{color:rgba(200,220,238,.60)!important}
+.side-progress .muted{color:rgba(200,220,238,.50)!important}
+.sidebar-bottom .bar{background:rgba(255,255,255,.12)!important;height:5px!important;border-radius:99px!important}
+.sidebar-bottom .bar b{background:linear-gradient(90deg,#6FB7FF,#E86C9C)!important;border-radius:99px!important}
+.side-note{color:rgba(200,220,238,.60)!important}
+.side-note:hover{color:#fff!important}
+
+/* 顶栏 */
+#topbar{background:rgba(7,20,34,.68)!important;border-bottom:1px solid rgba(180,214,242,.15)!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+.crumb{color:rgba(200,220,238,.60)!important}
+.crumb b{color:#F1F7FE!important}
+.crumb span{color:rgba(165,205,240,.35)!important}
+.search-trigger{background:rgba(9,25,43,.42)!important;border:1px solid rgba(165,205,240,.22)!important;border-radius:10px!important;color:rgba(226,239,251,.78)!important}
+.search-trigger:hover{border-color:rgba(165,205,240,.5)!important;color:#fff!important}
+.search-trigger kbd{border-color:rgba(165,205,240,.22)!important;background:rgba(255,255,255,.05)!important;color:rgba(200,220,238,.6)!important;border-radius:4px!important}
+.avatar{background:#7CC4F2!important;color:#06131D!important;border-radius:50%!important;font-family:Georgia,serif!important}
+.mobile-toggle{color:#F1F7FE!important}
+#read-progress b{background:linear-gradient(90deg,#6FB7FF,#E86C9C)!important}
+
+/* 通用标题与正文 */
+.page-heading h1,.editorial-head h1,.article-header h1,.page-banner h1,.section-head h2,.chapter-card h3,.continue-info h3,.lesson-row h3,.article .article-section>h2,.lesson-reading h2,.lesson-video>h2,.video-chapter-title,.video-page-head h1,.readout strong{color:#F1F7FE!important}
+.editorial-head .eyebrow{color:#9bd7ff!important}
+.editorial-head .head-en{color:rgba(200,220,238,.55)!important}
+.editorial-head p,.page-heading p,.date-chip,.article-meta,.continue-info .tiny,.continue-info p,.chapter-card p,.chapter-card-bottom,.lesson-row p,.lesson-no,.lesson-status,.page-banner p,.chapter-summary,.article-header>.text-link,.section-head .text-link,.video-note,.video-links,.video-chapter-no,.video-chapter-count,.video-overview span,.tiny,.muted{color:rgba(200,220,238,.60)!important}
+.article .article-section>h2{border-bottom-color:rgba(180,214,242,.15)!important}
+.article .article-section>h2:before{background:#6FB7FF!important}
+.article .article-section>h2 small,.lesson-video>h2 small{color:rgba(200,220,238,.60)!important}
+.article-section>p,.lesson-reading,.lesson-reading p,.article .example-steps,.article-expanded #textbook .textbook-solution,.textbook-problem{color:rgba(241,247,254,.88)!important}
+.point-list b{color:#F1F7FE!important}
+.point-list p{color:rgba(226,239,251,.82)!important}
+.point-list li{border-bottom-color:rgba(180,214,242,.15)!important}
+.textbook-no{color:#9bd7ff!important;border-color:rgba(111,183,255,.5)!important}
+.textbook-solution-label{color:#9bd7ff!important;border-left-color:#6FB7FF!important}
+.article-expanded #textbook .textbook-head{border-bottom-color:rgba(180,214,242,.15)!important}
+.article-expanded #textbook .textbook-problem{border-bottom-color:rgba(180,214,242,.15)!important}
+.article .textbook-example{border-top-color:rgba(180,214,242,.15)!important}
+.prose p{color:rgba(226,239,251,.82)!important}
+.prose h2{color:#F1F7FE!important}
+.prose a,.lab-context a{color:#9bd7ff!important}
+
+/* 按钮 / 链接 / 表单 */
+.btn{border-radius:10px!important;border:1px solid rgba(165,205,240,.24)!important;background:rgba(9,25,43,.42)!important;color:#F1F7FE!important;box-shadow:none!important}
+.btn:hover{background:rgba(255,255,255,.10)!important;border-color:rgba(165,205,240,.45)!important;color:#fff!important;transform:none!important}
+.btn.primary,.btn.on{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important;box-shadow:none!important}
+.btn.primary:hover,.btn.on:hover{background:#9ed4ff!important;border-color:#9ed4ff!important;color:#06131D!important}
+.text-link{color:rgba(226,239,251,.80)!important}
+.text-link:hover{color:#9bd7ff!important}
+.round-link,.continue-card .round-link{border:1px solid rgba(165,205,240,.24)!important;background:rgba(9,25,43,.42)!important;color:#9bd7ff!important;border-radius:50%!important}
+.tabs{background:rgba(9,25,43,.55)!important;border:1px solid rgba(165,205,240,.18)!important;border-radius:999px!important;padding:3px!important;gap:3px!important;backdrop-filter:blur(16px) saturate(1.2)!important;-webkit-backdrop-filter:blur(16px) saturate(1.2)!important}
+.tabs button{border-radius:999px!important;color:rgba(226,239,251,.80)!important;background:transparent!important}
+.tabs button:hover{color:#fff!important}
+.tabs button.active{background:#7CC4F2!important;color:#06131D!important;box-shadow:none!important}
+input,textarea,select,.fill-input,.select{background:rgba(9,25,43,.50)!important;border-color:rgba(165,205,240,.22)!important;color:#F1F7FE!important}
+input::placeholder,textarea::placeholder{color:rgba(200,220,238,.45)!important}
+select option{background:#0b1f33;color:#F1F7FE}
+input[type=range]{accent-color:#6FB7FF!important}
+
+/* 首页 */
+.hero.cover-hero{background:rgba(9,25,43,.62)!important;border:1px solid rgba(165,205,240,.18)!important;border-radius:16px!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+.cover-hero:before{background:linear-gradient(90deg,#6FB7FF 0 31%,#E86C9C 31% 35%,rgba(165,205,240,.25) 35% 100%)!important;height:3px!important}
+.cover-hero .pill{background:rgba(111,183,255,.14)!important;border:1px solid rgba(111,183,255,.30)!important;border-radius:999px!important;color:#9bd7ff!important;padding:3px 10px!important}
+.cover-hero h2{color:#F1F7FE!important}
+.cover-hero h2 em{color:#E86C9C!important}
+.cover-hero .hero-copy>p{color:rgba(226,239,251,.82)!important}
+.cover-hero .text-link{color:rgba(226,239,251,.80)!important;border-bottom-color:rgba(165,205,240,.35)!important}
+.cover-hero .hero-art{padding:26px 24px 26px 8px!important}
+.intuition-card,.lesson-intuition{background:rgba(5,14,28,.72)!important;border:1px solid rgba(165,205,240,.18)!important;border-radius:16px!important;color:#F1F7FE!important;box-shadow:none!important;backdrop-filter:blur(16px) saturate(1.2)!important;-webkit-backdrop-filter:blur(16px) saturate(1.2)!important}
+.intuition-card:before,.lesson-intuition:before{background:#6FB7FF!important}
+.intuition-head,.intuition-foot{border-color:rgba(180,214,242,.15)!important}
+.intuition-kicker{color:#9bd7ff!important}
+.intuition-title{color:#F1F7FE!important}
+.intuition-readout span,.intuition-control{color:rgba(200,220,238,.60)!important}
+.intuition-readout b{color:#F1F7FE!important}
+.intuition-readout i{color:#6FB7FF!important}
+.intuition-control input[type=range]{background:rgba(255,255,255,.18)!important}
+.intuition-control input[type=range]::-webkit-slider-thumb{background:#7CC4F2!important;border-color:#071422!important;box-shadow:0 0 0 1px #7CC4F2!important}
+.intuition-control input[type=range]::-moz-range-thumb{background:#7CC4F2!important;border-color:#071422!important}
+.intuition-control output{color:#F1F7FE!important}
+.int-grid line{stroke:rgba(165,205,240,.10)!important}
+.int-axis{stroke:rgba(200,220,238,.55)!important}
+.int-axis-label{fill:rgba(200,220,238,.65)!important}
+.int-curve{stroke:#F1F7FE!important}
+.int-sec{stroke:#6FB7FF!important}
+.int-tan{stroke:#E86C9C!important}
+.int-dx,.int-dy{stroke:#6FB7FF!important}
+.int-point{stroke:#071422!important}
+.int-point-p{fill:#F1F7FE!important}
+.int-point-q{fill:#6FB7FF!important}
+.int-point-label{fill:#F1F7FE!important}
+.int-legend text{fill:rgba(200,220,238,.70)!important}
+.map-tabs{border-bottom-color:rgba(180,214,242,.15)!important}
+.map-tabs button{color:rgba(200,220,238,.60)!important}
+.map-tabs button:hover{color:#fff!important}
+.map-tabs button.active{color:#fff!important;border-bottom-color:#6FB7FF!important}
+.map-panel{border-left-color:rgba(180,214,242,.15)!important}
+.map-panel-label,.map-arrow,.map-domain,.map-note{color:rgba(200,220,238,.60)!important}
+.map-x-value{color:#F1F7FE!important}
+.map-y-value{color:#9bd7ff!important}
+.map-y-value.invalid,.map-note.invalid{color:#F2A9C4!important}
+.metrics{border-top-color:rgba(180,214,242,.15)!important;border-bottom-color:rgba(180,214,242,.15)!important}
+.metric{border-right-color:rgba(180,214,242,.15)!important}
+.metric .metric-icon{background:transparent!important;color:#9bd7ff!important}
+.metric strong{color:#F1F7FE!important}
+.metric span{color:rgba(200,220,238,.60)!important}
+.section-head{border-bottom-color:rgba(180,214,242,.15)!important}
+.section-head h2{color:#F1F7FE!important}
+.section-head h2 span{color:#6FB7FF!important}
+.section-head .text-link{color:rgba(226,239,251,.75)!important}
+.continue-card,.chapter-card,.page-banner,.lesson-list,.concept,.example-box,.quiz-card,.formula-card,.progress-summary>div,.video-card,.video-overview>div,.video-chapter,.video-empty,.empty,.lesson-goal,.transfer-answer,.graph-panel,.lab-control{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;border-radius:16px!important;box-shadow:none!important;color:#F1F7FE!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+.continue-card{border-radius:16px!important;padding:22px 24px!important}
+.continue-card:hover{border-color:rgba(111,183,255,.42)!important;background:rgba(14,44,66,.68)!important}
+.chapter-tile{background:rgba(111,183,255,.12)!important;border-right:0!important;border-radius:12px!important;color:#9bd7ff!important;min-width:64px!important;width:64px!important;height:64px!important;font:italic 30px/1 Georgia,serif!important}
+.tip-card{border:0!important;border-left:2px solid #6FB7FF!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:4px 0 4px 20px!important}
+.tip-title{color:#9bd7ff!important}
+.tip-card p{color:rgba(226,239,251,.82)!important}
+.tip-card a{color:rgba(200,220,238,.60)!important}
+.tip-links a{color:#9bd7ff!important}
+.tip-links a:hover{color:#fff!important}
+.chapter-card{border:1px solid rgba(165,205,240,.16)!important;padding:18px!important;border-radius:14px!important}
+.chapter-card:hover{border-color:rgba(111,183,255,.42)!important;background:rgba(14,44,66,.68)!important;transform:none!important;box-shadow:none!important}
+.chapter-mark,#home-chapters .chapter-card:nth-child(3n+2) .chapter-mark,#home-chapters .chapter-card:nth-child(3n) .chapter-mark{color:#6FB7FF!important}
+.chapter-number{color:rgba(200,220,238,.60)!important}
+.chapter-card .bar{background:rgba(255,255,255,.12)!important;height:4px!important;border-radius:99px!important}
+.chapter-card .bar b{background:linear-gradient(90deg,#6FB7FF,#E86C9C)!important;border-radius:99px!important}
+.volume-label{color:rgba(200,220,238,.60)!important}
+.volume-label:after{background:rgba(180,214,242,.15)!important}
+.page-banner{padding:24px 26px!important}
+.chapter-summary{color:rgba(226,239,251,.78)!important}
+
+/* 课程列表 */
+.lesson-list{overflow:hidden}
+.lesson-row{background:transparent!important;border-bottom-color:rgba(180,214,242,.12)!important}
+.lesson-row:hover{background:rgba(255,255,255,.05)!important}
+.lesson-row h3{color:#F1F7FE!important}
+.lesson-status.done{color:#7CC4F2!important}
+.optional{background:rgba(232,108,156,.14)!important;color:#F2A9C4!important;border-radius:999px!important;padding:2px 7px!important}
+
+/* 讲义 / 阅读页 */
+.article-header{border-bottom-color:rgba(180,214,242,.15)!important}
+.article-header>.text-link:hover{color:#9bd7ff!important}
+.article-meta span{border-right-color:rgba(180,214,242,.15)!important}
+.lesson-goal,.transfer-answer{background:rgba(255,255,255,.05)!important;border-color:rgba(180,214,242,.15)!important;border-radius:12px!important}
+.lesson-goal h2,.transfer-answer summary{color:#9bd7ff!important}
+.lesson-bottom{border-top-color:rgba(180,214,242,.15)!important}
+.article-section .formula-box,.lesson-reading .formula-box,.formula-card .formula-box,.must-formula-math{background:rgba(111,183,255,.10)!important;border-left:3px solid #6FB7FF!important;border-radius:3px 10px 10px 3px!important;color:#EAF5FF!important}
+.example-box{border:1px solid rgba(180,214,242,.15)!important;border-radius:14px!important}
+.example-prompt{background:rgba(111,183,255,.10)!important;color:#F1F7FE!important;border-bottom:1px solid rgba(180,214,242,.15)!important}
+.article .example-steps li::marker{color:#6FB7FF!important}
+.step-number{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+.notice,.article-expanded .notice{background:rgba(232,108,156,.10)!important;border-left:3px solid #E86C9C!important;border-radius:3px 10px 10px 3px!important;color:rgba(241,247,254,.88)!important}
+.notice .icon{color:#F2A9C4!important}
+.quiz-card{border-radius:16px!important;padding:20px!important}
+.quiz-meta{color:rgba(200,220,238,.60)!important}
+.quiz-type{background:rgba(111,183,255,.14)!important;border:1px solid rgba(111,183,255,.40)!important;color:#9bd7ff!important;border-radius:999px!important;padding:1px 7px!important}
+.quiz-prompt{color:#F1F7FE!important}
+.quiz-option{background:rgba(255,255,255,.05)!important;border:1px solid rgba(165,205,240,.18)!important;border-radius:10px!important;color:#F1F7FE!important}
+.quiz-option:hover{background:rgba(111,183,255,.10)!important}
+.quiz-option:has(input:checked){background:rgba(111,183,255,.16)!important;border-color:#6FB7FF!important;color:#EAF5FF!important}
+.quiz-option .letter{color:rgba(200,220,238,.60)!important}
+.feedback{background:rgba(111,183,255,.12)!important;border-left:3px solid #6FB7FF!important;color:#DCEFFF!important;border-radius:0 10px 10px 0!important}
+.feedback.wrong{background:rgba(232,108,156,.12)!important;border-left-color:#E86C9C!important;color:#FFE6F0!important}
+.feedback strong{color:#F1F7FE!important}
+.lesson-aside{top:94px}
+.aside-panel{background:transparent!important;border:0!important;border-top:1px solid rgba(180,214,242,.15)!important;border-radius:0!important;padding:17px 0 18px!important;box-shadow:none!important;backdrop-filter:none!important}
+.aside-label{color:#9bd7ff!important}
+.aside-panel a{color:rgba(226,239,251,.72)!important}
+.aside-panel a:hover{color:#fff!important}
+.aside-panel .next-lesson{color:#F1F7FE!important}
+.aside-course a.current{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important;border-radius:8px!important;border-left:2px solid #6FB7FF!important}
+.aside-video-item{background:transparent!important;border-bottom-color:rgba(180,214,242,.12)!important}
+.aside-video-item:hover{background:rgba(255,255,255,.04)!important}
+.aside-video-item b{color:#F1F7FE!important}
+.aside-video-item small{color:rgba(200,220,238,.60)!important}
+
+/* 视频课 */
+.video-flag{background:rgba(111,183,255,.14)!important;color:#9bd7ff!important;border-radius:999px!important}
+.lesson-video{border-bottom-color:rgba(180,214,242,.15)!important}
+.video-card{border-radius:14px!important;overflow:hidden}
+.video-card:hover{border-color:rgba(111,183,255,.42)!important;box-shadow:none!important}
+.video-facade{background:#06131D!important}
+.video-play{background:rgba(7,20,34,.80)!important;color:#9bd7ff!important}
+.video-facade:hover .video-play{background:#7CC4F2!important;color:#06131D!important}
+.video-duration{background:rgba(5,14,28,.82)!important;color:#F1F7FE!important}
+.video-info{padding:12px 14px 13px!important}
+.video-source{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important;border-radius:999px!important}
+.video-title{color:#F1F7FE!important}
+.video-links a{color:#9bd7ff!important}
+.video-links a:hover{color:#fff!important}
+.video-overview>div{padding:16px 18px!important}
+.video-overview strong{color:#F1F7FE!important}
+.video-chapter{overflow:hidden}
+.video-chapter>summary:hover{background:rgba(255,255,255,.04)!important}
+.video-chapter-count{background:rgba(111,183,255,.14)!important;color:#9bd7ff!important}
+.video-chapter-body{border-top-color:rgba(180,214,242,.12)!important}
+.video-chapter>summary .icon{color:#9bd7ff!important}
+.video-lessons-label,.video-lessons i{color:rgba(200,220,238,.60)!important}
+.video-empty{border:1px dashed rgba(165,205,240,.22)!important;background:rgba(9,25,43,.68)!important;color:rgba(226,239,251,.80)!important;border-radius:14px!important}
+.lesson-video-more{color:#9bd7ff!important}
+.search-result.search-video{background:rgba(111,183,255,.10)!important;border-color:rgba(111,183,255,.30)!important}
+.search-result.search-video strong{color:#9bd7ff!important}
+
+/* 练习 / 公式 / 实验室 / 进度 / 搜索 */
+.practice-toolbar label{color:rgba(200,220,238,.60)!important}
+.empty{border:1px dashed rgba(165,205,240,.22)!important;color:rgba(226,239,251,.80)!important}
+.empty .icon{color:#6FB7FF!important}
+.empty h2{color:#F1F7FE!important}
+.empty p{color:rgba(200,220,238,.60)!important}
+.formula-card{padding:18px!important}
+.formula-card h3{color:#F1F7FE!important}
+.formula-card .tiny{color:rgba(200,220,238,.60)!important}
+.lab-tabs{background:rgba(9,25,43,.55)!important;border-radius:999px!important;border:1px solid rgba(165,205,240,.18)!important;padding:3px!important}
+.lab-tabs button{border-radius:999px!important;color:rgba(226,239,251,.80)!important}
+.lab-tabs button.active{background:#7CC4F2!important;color:#06131D!important}
+.graph-head{border-bottom-color:rgba(180,214,242,.15)!important}
+.graph-head h2{color:#F1F7FE!important}
+.graph-head small{color:rgba(200,220,238,.60)!important}
+.graph{background:rgba(5,14,28,.72)!important}
+.graph-foot{border-top-color:rgba(180,214,242,.15)!important;color:rgba(200,220,238,.60)!important}
+.lab-control h3{color:#F1F7FE!important}
+.lab-control p{color:rgba(226,239,251,.80)!important}
+.range-label{color:rgba(226,239,251,.80)!important}
+.range-label output{color:#9bd7ff!important}
+.range-endpoints{color:rgba(200,220,238,.45)!important}
+.readout{background:rgba(111,183,255,.12)!important;border-radius:10px!important;color:#DCEFFF!important}
+.readout strong{color:#9bd7ff!important}
+.lab-context{border-top-color:rgba(180,214,242,.15)!important}
+.progress-summary strong{color:#9bd7ff!important}
+.progress-summary small{color:rgba(200,220,238,.60)!important}
+.not-found h1{color:#F1F7FE!important}
+.not-found p{color:rgba(200,220,238,.60)!important}
+footer{border-top-color:rgba(180,214,242,.15)!important;color:rgba(200,220,238,.52)!important}
+footer a{color:rgba(200,220,238,.60)!important}
+
+/* 弹窗 / 搜索 / 提示 */
+dialog{background:rgba(7,20,34,.92)!important;border:1px solid rgba(165,205,240,.22)!important;border-radius:16px!important;color:#F1F7FE!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important;box-shadow:0 25px 90px rgba(0,0,0,.45)!important}
+dialog::backdrop{background:rgba(4,12,22,.58)!important;backdrop-filter:blur(4px)!important}
+.search-head{border-bottom-color:rgba(180,214,242,.15)!important}
+.search-head .icon{color:#9bd7ff!important}
+.search-head input{background:transparent!important;color:#F1F7FE!important}
+.keycap{background:rgba(255,255,255,.06)!important;border-color:rgba(165,205,240,.20)!important;color:rgba(226,239,251,.70)!important;border-radius:4px!important}
+.search-foot{border-top-color:rgba(180,214,242,.15)!important;color:rgba(200,220,238,.60)!important}
+.search-result:hover{background:rgba(111,183,255,.12)!important}
+.search-result strong{color:#F1F7FE!important}
+.search-result small{color:rgba(200,220,238,.60)!important}
+.search-empty{color:rgba(200,220,238,.60)!important}
+#toast{background:rgba(7,20,34,.94)!important;border:1px solid rgba(165,205,240,.22)!important;color:#F1F7FE!important;border-radius:999px!important;box-shadow:0 8px 24px rgba(0,0,0,.35)!important}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline-color:#6FB7FF!important}
+
+/* 移动端 */
+@media(max-width:720px){
+  #sidebar{background:rgba(7,20,34,.94)!important;box-shadow:10px 0 40px rgba(0,0,0,.35)!important}
+  .cover-hero .hero-art{padding:0 16px 18px!important}
+  .hero.cover-hero{background:rgba(9,25,43,.62)!important}
+}
+
+/* ===== 第二轮修正：页头玻璃、讲读页与右侧栏容器、公式手册 ===== */
+.page-heading,.editorial-head{background:rgba(9,25,43,.55)!important;border:1px solid rgba(165,205,240,.16)!important;border-radius:16px!important;padding:22px 24px!important;backdrop-filter:blur(18px) saturate(1.2)!important;-webkit-backdrop-filter:blur(18px) saturate(1.2)!important}
+.page-heading .eyebrow,.editorial-head .eyebrow{color:#9bd7ff!important}
+.article{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;border-radius:16px!important;padding:28px 32px!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important;color:#F1F7FE!important;box-shadow:none!important}
+.article-header{padding-bottom:18px!important}
+.lesson-intuition{background:rgba(5,14,28,.55)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.lesson-aside{background:rgba(9,25,43,.55)!important;border:1px solid rgba(165,205,240,.16)!important;border-radius:16px!important;padding:16px 18px!important;backdrop-filter:blur(18px) saturate(1.2)!important;-webkit-backdrop-filter:blur(18px) saturate(1.2)!important;position:sticky!important;top:94px!important;max-height:calc(100vh - 110px)!important;overflow-y:auto!important}
+.aside-panel{background:transparent!important;border:0!important;border-radius:0!important;padding:0 0 14px!important;box-shadow:none!important;backdrop-filter:none!important}
+.aside-panel+.aside-panel{border-top:1px solid rgba(180,214,242,.15)!important;padding-top:14px!important}
+.aside-panel:last-child{padding-bottom:0!important}
+.formula-chapter,.formula-chapter[open]{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;border-radius:16px!important;overflow:hidden!important;margin-bottom:12px!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important;box-shadow:none!important}
+.formula-chapter>summary{background:transparent!important}
+.formula-chapter>summary:hover{background:rgba(255,255,255,.04)!important}
+.formula-chapter-title{color:#F1F7FE!important}
+.formula-chapter-count{background:rgba(111,183,255,.14)!important;color:#9bd7ff!important;border-radius:999px!important;padding:1px 8px!important}
+.formula-chapter>summary .icon{color:#9bd7ff!important}
+.formula-chapter-body{border-top:1px solid rgba(180,214,242,.12)!important}
+.formula-lesson{border-bottom-color:rgba(180,214,242,.10)!important}
+.formula-lesson-head a{color:#F1F7FE!important;border-bottom-color:rgba(180,214,242,.15)!important}
+.formula-lesson-head a span{color:#9bd7ff!important}
+.formula-lesson-head b{color:#F1F7FE!important}
+.formula-lesson-head small{color:rgba(200,220,238,.60)!important}
+.formula-lesson-head a:hover b{color:#9bd7ff!important}
+.must-formula{border-bottom-color:rgba(180,214,242,.15)!important}
+.must-formula-head b{color:#F1F7FE!important}
+.must-formula-head span{color:rgba(200,220,238,.65)!important}
+.must-formula-math{background:rgba(111,183,255,.10)!important;border-left:3px solid #6FB7FF!important;border-radius:3px 10px 10px 3px!important;color:#EAF5FF!important}
+@media(max-width:900px){
+  .article{padding:22px 18px!important}
+  .lesson-aside{position:static!important;max-height:none!important;margin-top:16px!important}
+  .page-heading,.editorial-head{padding:18px 18px!important}
+}
+
+/* ===== 第三轮：公式卡片去掉白底、进度条轨道 ===== */
+.formula-lesson .must-formula{background:rgba(5,14,28,.38)!important;border:1px solid rgba(180,214,242,.14)!important;border-radius:12px!important;padding:12px 14px!important}
+.formula-lesson .must-formula-math{background:rgba(111,183,255,.12)!important;border-left:3px solid #6FB7FF!important;border-radius:3px 10px 10px 3px!important;color:#EAF5FF!important}
+#main .bar{background:rgba(255,255,255,.15)!important;height:5px!important;border-radius:99px!important}
+#main .bar b{background:linear-gradient(90deg,#6FB7FF,#E86C9C)!important;border-radius:99px!important}
+.search-empty .btn{color:#9bd7ff!important}

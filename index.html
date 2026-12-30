@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-wall="snail">
+<html lang="zh-CN" data-wall="azure" class="mygo-stage">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1098,6 +1098,226 @@ html.mygo-stage .top-nav .nav-math:hover{color:#fff!important;border-bottom-colo
 @media (max-width:720px){
   .top-nav .nav-math{padding:7px 9px 7px 11px!important;margin-left:2px;font-size:12.5px!important}
 }
+
+/* ===== 全站统一 MyGO 蓝调时刻舞台（程序阅读题同款）：知识区 / 题目区 / 真题区 ===== */
+html.mygo-stage{
+  --bg:#071422!important;--panel:rgba(9,25,43,.68)!important;--ink:#F1F7FE!important;
+  --muted:rgba(226,239,251,.80)!important;--line:rgba(180,214,242,.15)!important;
+  --orange:#7CC4F2!important;--orange-soft:rgba(111,183,255,.16)!important;
+  --teal:#6FB7FF!important;--teal-soft:rgba(111,183,255,.14)!important;
+  --gold:#F2A9C4!important;--gold-soft:rgba(232,108,156,.12)!important;
+  --code-bg:rgba(5,14,28,.72)!important;
+}
+html.mygo-stage body{background:#071422!important;color:var(--my-ink1)!important}
+html.mygo-stage .wrap{color:var(--my-ink1)}
+html.mygo-stage code{background:rgba(111,183,255,.16);color:#CFE9FF;border:0}
+
+/* 顶栏补充（高数入口 / 壁纸面板） */
+html.mygo-stage .top-nav .nav-math{color:#9bd7ff!important;border-left-color:rgba(180,214,242,.18)!important}
+html.mygo-stage .wall-panel{background:rgba(7,20,34,.9)!important;border-color:rgba(165,205,240,.2)!important;color:#F1F7FE!important;backdrop-filter:blur(18px) saturate(1.2)}
+html.mygo-stage .wall-panel-head{color:#F1F7FE!important}
+html.mygo-stage .wall-auto{background:rgba(9,25,43,.6)!important;border-color:rgba(165,205,240,.18)!important;color:#F1F7FE!important}
+html.mygo-stage .wall-auto small{color:rgba(200,220,238,.6)!important}
+html.mygo-stage .wall-item{background:rgba(9,25,43,.55)!important;border-color:rgba(165,205,240,.16)!important;color:#E6F1FD!important}
+html.mygo-stage .wall-item.active{border-color:#6FB7FF!important}
+
+/* 首页 Hero */
+html.mygo-stage .hero{background:rgba(9,25,43,.62)!important;border:1px solid rgba(165,205,240,.18)!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage .hero::before,html.mygo-stage .hero::after{display:none!important}
+html.mygo-stage .hero-kicker{color:rgba(200,220,238,.60)!important}
+html.mygo-stage .hero h1{color:#F1F7FE!important}
+html.mygo-stage .hero h1 em{color:#6FB7FF!important}
+html.mygo-stage .hero p.lead{color:rgba(226,239,251,.82)!important}
+html.mygo-stage .hero-btn.primary{background:#7CC4F2!important;color:#06131D!important;border-color:transparent!important}
+html.mygo-stage .hero-btn.ghost{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.24)!important;color:#F1F7FE!important}
+html.mygo-stage .hstat{background:rgba(255,255,255,.05)!important;border-color:rgba(180,214,242,.15)!important}
+html.mygo-stage .hstat b{color:#F1F7FE!important}
+html.mygo-stage .hstat span{color:rgba(200,220,238,.60)!important}
+html.mygo-stage .hero-source,html.mygo-stage .hero-source span{color:rgba(200,220,238,.60)!important}
+html.mygo-stage .hero-source a{color:#9bd7ff!important;border-bottom-color:rgba(111,183,255,.45)!important}
+html.mygo-stage .progress-mini{border-color:rgba(180,214,242,.15)!important}
+html.mygo-stage .hero-stats{border-top-color:rgba(180,214,242,.15)!important}
+html.mygo-stage .map-title,html.mygo-stage .continue-card{color:#F1F7FE!important}
+html.mygo-stage .hero .lead b,html.mygo-stage .hero .lead strong{color:#F1F7FE!important}
+
+/* 章节跳转台 / 工具条 / 搜索条 */
+html.mygo-stage .jumpdeck{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage .jump-label{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage .jbtn{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.20)!important;color:rgba(226,239,251,.80)!important}
+html.mygo-stage .jbtn:hover{border-color:rgba(165,205,240,.45)!important;color:#fff!important}
+html.mygo-stage .jbtn.active{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage .jump-current{color:rgba(200,220,238,.60)!important}
+html.mygo-stage .jump-scroll::-webkit-scrollbar-thumb{background:rgba(165,205,240,.25)!important}
+html.mygo-stage .view-tools{background:rgba(9,25,43,.62)!important;border:1px solid rgba(165,205,240,.16)!important;border-radius:14px!important;padding:10px 12px!important;backdrop-filter:blur(16px) saturate(1.2)!important;-webkit-backdrop-filter:blur(16px) saturate(1.2)!important}
+html.mygo-stage .view-tools .note{color:rgba(226,239,251,.80)!important}
+html.mygo-stage .pill-btn{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.22)!important;color:#F1F7FE!important}
+html.mygo-stage .pill-btn:hover{border-color:rgba(165,205,240,.5)!important}
+html.mygo-stage .pill-btn.active{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage .pill-btn.dark{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage .search-box,html.mygo-stage .search-input,html.mygo-stage .search-wrap{background:rgba(9,25,43,.5)!important;border-color:rgba(165,205,240,.2)!important;color:#F1F7FE!important}
+html.mygo-stage input,html.mygo-stage textarea,html.mygo-stage select{background:rgba(9,25,43,.5)!important;color:#F1F7FE!important;border-color:rgba(165,205,240,.2)!important}
+html.mygo-stage input::placeholder,html.mygo-stage textarea::placeholder{color:rgba(200,220,238,.45)!important}
+
+/* 章节 / 题目章节标题 */
+html.mygo-stage .chapter-head,html.mygo-stage .prob-chapter-head,html.mygo-stage .exam-topic-head{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;color:#F1F7FE!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage .chapter-head::after{color:rgba(111,183,255,.07)!important}
+html.mygo-stage .chapter-num,html.mygo-stage .prob-chapter-head .pno{background:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage .chapter-head h2,html.mygo-stage .prob-chapter-head h2,html.mygo-stage .exam-topic-head h3{color:#F1F7FE!important}
+html.mygo-stage .chapter-head p,html.mygo-stage .prob-chapter-head span.range,html.mygo-stage .exam-topic-head p{color:rgba(226,239,251,.72)!important}
+html.mygo-stage .chapter-meta span{background:rgba(255,255,255,.08)!important;color:rgba(226,239,251,.78)!important}
+html.mygo-stage .chapter-meta span.tag{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage .chapter-toggle,html.mygo-stage .chapter-jump,html.mygo-stage .topic-jump{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.24)!important;color:#F1F7FE!important}
+html.mygo-stage .chapter-jump:hover,html.mygo-stage .topic-jump:hover{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage .exam-topic-kicker{color:#9bd7ff!important}
+html.mygo-stage .exam-topic-progress{color:#F2A9C4!important}
+
+/* 知识区：全部改成深海蓝玻璃 */
+html.mygo-stage #knowledgeView{--k-ink:#F1F7FE;--k-mut:rgba(226,239,251,.80);--k-teal:#6FB7FF;--k-teal-soft:rgba(111,183,255,.14);--k-line:rgba(165,205,240,.16);--k-card:rgba(9,25,43,.68);--k-pink:#E86C9C;--k-pink-soft:rgba(232,108,156,.10);--k-pink-line:rgba(232,108,156,.30)}
+html.mygo-stage #knowledgeView .chapter-head{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;border-left:4px solid #6FB7FF!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage #knowledgeView .chapter-head::after{color:rgba(111,183,255,.07)!important}
+html.mygo-stage #knowledgeView .chapter-num{background:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage #knowledgeView .chapter-meta span{background:rgba(255,255,255,.07)!important;color:rgba(226,239,251,.78)!important}
+html.mygo-stage #knowledgeView .chapter-meta span.tag{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .chapter-head h2{color:#F1F7FE!important}
+html.mygo-stage #knowledgeView .chapter-head p{color:rgba(226,239,251,.78)!important}
+html.mygo-stage #knowledgeView .chapter-progress{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .chapter-toggle,html.mygo-stage #knowledgeView .chapter-jump{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.24)!important;color:#F1F7FE!important}
+html.mygo-stage #knowledgeView .chapter-jump:hover{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage #knowledgeView .sec{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage #knowledgeView .sec.learned{background:rgba(14,44,66,.68)!important;border-color:rgba(111,183,255,.42)!important}
+html.mygo-stage #knowledgeView .sec.learned::before{background:#6FB7FF!important}
+html.mygo-stage #knowledgeView .sec-head{border-bottom-color:rgba(180,214,242,.15)!important}
+html.mygo-stage #knowledgeView .sec-no{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .sec-head h3{color:#F1F7FE!important}
+html.mygo-stage #knowledgeView .ep-link{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.22)!important;color:rgba(226,239,251,.78)!important}
+html.mygo-stage #knowledgeView .ep-link:hover{background:rgba(111,183,255,.16)!important;border-color:rgba(111,183,255,.45)!important;color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .sec-learn{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.24)!important;color:rgba(226,239,251,.80)!important}
+html.mygo-stage #knowledgeView .sec-learn:hover{border-color:#6FB7FF!important;color:#fff!important}
+html.mygo-stage #knowledgeView .sec-learn.learned{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage #knowledgeView .sec-jump{background:transparent!important;border-color:rgba(111,183,255,.4)!important;color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .sec-jump:hover{background:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage #knowledgeView .sec-oneline{background:linear-gradient(90deg,rgba(111,183,255,.16),rgba(111,183,255,.03))!important;border-left-color:#6FB7FF!important}
+html.mygo-stage #knowledgeView .sec-oneline-tag{background:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage #knowledgeView .sec-oneline p{color:#F1F7FE!important}
+html.mygo-stage #knowledgeView .sec-label{color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .sec-label::before{background:#6FB7FF!important}
+html.mygo-stage #knowledgeView .core-list li{color:rgba(241,247,254,.92)!important}
+html.mygo-stage #knowledgeView .core-list li::before{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .sec-why p{background:rgba(255,255,255,.05)!important;border-color:rgba(180,214,242,.13)!important;color:rgba(241,247,254,.92)!important}
+html.mygo-stage #knowledgeView .sec-why p::before{background:#6FB7FF!important}
+html.mygo-stage #knowledgeView .code-box{background:rgba(5,14,28,.72)!important;border-color:rgba(180,214,242,.15)!important;box-shadow:none!important}
+html.mygo-stage #knowledgeView .sec-example{background:rgba(111,183,255,.07)!important;border-color:rgba(111,183,255,.28)!important}
+html.mygo-stage #knowledgeView .sec-example-head{color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .sec-example-head::before{background:#6FB7FF!important}
+html.mygo-stage #knowledgeView .sec-example-code{background:rgba(5,14,28,.78)!important;color:#DBE9F7!important;border-color:rgba(180,214,242,.15)!important}
+html.mygo-stage #knowledgeView .sec-example-out{background:rgba(255,255,255,.05)!important;border-color:rgba(180,214,242,.15)!important}
+html.mygo-stage #knowledgeView .sec-example-out>span{color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .sec-example-out pre{color:#E3EEFA!important}
+html.mygo-stage #knowledgeView .sec-example-note{color:rgba(226,239,251,.80)!important;border-left-color:rgba(111,183,255,.45)!important}
+html.mygo-stage #knowledgeView .pitfalls{background:rgba(232,108,156,.10)!important;border-color:rgba(232,108,156,.30)!important}
+html.mygo-stage #knowledgeView .pitfalls-title{color:#F2A9C4!important}
+html.mygo-stage #knowledgeView .pitfalls-title::before{background:#E86C9C!important}
+html.mygo-stage #knowledgeView .pitfalls li{color:rgba(241,247,254,.88)!important}
+html.mygo-stage #knowledgeView .term{background:rgba(255,255,255,.05)!important;border-color:rgba(180,214,242,.15)!important}
+html.mygo-stage #knowledgeView .term-k{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .term-v{color:rgba(226,239,251,.82)!important}
+html.mygo-stage #knowledgeView .sec-exam{border-top-color:rgba(180,214,242,.15)!important}
+html.mygo-stage #knowledgeView .sec-exam-tag{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage #knowledgeView .sec-exam p{color:rgba(226,239,251,.82)!important}
+
+/* 题目区 */
+html.mygo-stage .prob-card{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage .prob-card:hover{border-color:rgba(165,205,240,.38)!important;box-shadow:none!important}
+html.mygo-stage .prob-card.mastered{background:rgba(14,44,66,.68)!important;border-color:rgba(111,183,255,.42)!important}
+html.mygo-stage .prob-card.mastered::before{background:#6FB7FF!important}
+html.mygo-stage .prob-id{color:rgba(200,220,238,.60)!important}
+html.mygo-stage .prob-type{background:rgba(255,255,255,.07)!important;color:rgba(226,239,251,.80)!important;border:1px solid rgba(180,214,242,.14)!important}
+html.mygo-stage .prob-type.概念{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage .prob-type.读程序{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage .prob-type.编程{background:rgba(232,108,156,.14)!important;color:#F2A9C4!important}
+html.mygo-stage .prob-type.易错{background:rgba(232,108,156,.14)!important;color:#F2A9C4!important}
+html.mygo-stage .prob-back{color:rgba(200,220,238,.60)!important;border-bottom-color:rgba(165,205,240,.25)!important}
+html.mygo-stage .prob-back:hover{color:#fff!important}
+html.mygo-stage .prob-q{color:#F1F7FE!important}
+html.mygo-stage .prob-q pre{background:rgba(5,14,28,.72)!important;border-color:rgba(180,214,242,.15)!important;color:#DBE9F7!important}
+html.mygo-stage .ans-toggle{background:rgba(9,25,43,.42)!important;border-color:rgba(111,183,255,.4)!important;color:#9bd7ff!important}
+html.mygo-stage .ans-toggle:hover{background:rgba(255,255,255,.10)!important;color:#fff!important}
+html.mygo-stage .prob-master{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.24)!important;color:#F1F7FE!important}
+html.mygo-stage .prob-master .box{border-color:rgba(165,205,240,.5)!important}
+html.mygo-stage .prob-master:hover{border-color:#6FB7FF!important;color:#9bd7ff!important}
+html.mygo-stage .prob-master.mastered{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage .prob-master.mastered .box{background:rgba(6,19,29,.16)!important;border-color:rgba(6,19,29,.4)!important;color:#06131D!important}
+html.mygo-stage .answer{background:rgba(111,183,255,.10)!important;border-left-color:#6FB7FF!important;color:#F1F7FE!important}
+html.mygo-stage .answer b{color:#9bd7ff!important}
+html.mygo-stage .answer code{background:rgba(111,183,255,.18)!important;color:#CFE9FF!important}
+html.mygo-stage .empty-probs{background:rgba(9,25,43,.68)!important;border-color:rgba(165,205,240,.18)!important;color:rgba(226,239,251,.80)!important}
+html.mygo-stage .view-head{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;color:#F1F7FE!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage .view-head h2,html.mygo-stage .view-head h1{color:#F1F7FE!important}
+html.mygo-stage .view-head p{color:rgba(226,239,251,.78)!important}
+html.mygo-stage .pm-top{color:rgba(226,239,251,.78)!important}
+html.mygo-stage .pm-bar{background:rgba(255,255,255,.12)!important}
+html.mygo-stage .pm-bar i{background:linear-gradient(90deg,#6FB7FF,#E86C9C)!important}
+
+/* 真题区 · 选择题 */
+html.mygo-stage .exam-filter-wrap{background:rgba(9,25,43,.68)!important;border-color:rgba(165,205,240,.18)!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage .exam-filter{background:rgba(9,25,43,.42)!important;border-color:rgba(165,205,240,.2)!important;color:rgba(226,239,251,.80)!important}
+html.mygo-stage .exam-filter:hover{color:#fff!important;border-color:rgba(165,205,240,.45)!important}
+html.mygo-stage .exam-filter.active{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage .exam-card{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage .exam-card.correct{background:rgba(14,44,66,.68)!important;border-color:rgba(111,183,255,.42)!important}
+html.mygo-stage .exam-card.wrong{background:rgba(46,24,44,.62)!important;border-color:rgba(232,108,156,.42)!important}
+html.mygo-stage .exam-source{color:rgba(200,220,238,.60)!important}
+html.mygo-stage .exam-badge{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage .exam-jump{background:rgba(111,183,255,.14)!important;border-color:rgba(111,183,255,.35)!important;color:#9bd7ff!important}
+html.mygo-stage .exam-jump:hover{background:#7CC4F2!important;color:#06131D!important}
+html.mygo-stage .exam-stem{color:#F1F7FE!important}
+html.mygo-stage .exam-opt{background:rgba(255,255,255,.05)!important;border-color:rgba(165,205,240,.18)!important;color:#F1F7FE!important}
+html.mygo-stage .exam-opt:hover:not(:disabled){border-color:rgba(111,183,255,.45)!important;box-shadow:none!important}
+html.mygo-stage .exam-opt .opt-key{background:rgba(111,183,255,.16)!important;color:#9bd7ff!important}
+html.mygo-stage .exam-opt.correct{background:rgba(111,183,255,.16)!important;border-color:rgba(111,183,255,.5)!important;color:#EAF5FF!important}
+html.mygo-stage .exam-opt.correct .opt-key{background:#6FB7FF!important;color:#06131D!important}
+html.mygo-stage .exam-opt.correct .opt-mark{color:#6FB7FF!important}
+html.mygo-stage .exam-opt.wrong{background:rgba(232,108,156,.14)!important;border-color:rgba(232,108,156,.5)!important;color:#FFE6F0!important}
+html.mygo-stage .exam-opt.wrong .opt-key{background:#E86C9C!important;color:#06131D!important}
+html.mygo-stage .exam-opt.wrong .opt-mark{color:#F2A9C4!important}
+html.mygo-stage .exam-feedback{background:rgba(111,183,255,.10)!important;border-left-color:#6FB7FF!important;color:#F1F7FE!important}
+html.mygo-stage .exam-card.wrong .exam-feedback{border-left-color:#E86C9C!important;background:rgba(232,108,156,.10)!important;color:#F1F7FE!important}
+html.mygo-stage .exam-card.correct .exam-result{color:#9bd7ff!important}
+html.mygo-stage .exam-card.wrong .exam-result{color:#F2A9C4!important}
+html.mygo-stage .exam-explain code{background:rgba(111,183,255,.16)!important;color:#CFE9FF!important}
+html.mygo-stage .exam-card.wrong .exam-explain code{background:rgba(232,108,156,.16)!important;color:#FFD4E4!important}
+html.mygo-stage .exam-empty{background:rgba(9,25,43,.68)!important;border-color:rgba(165,205,240,.18)!important;color:rgba(226,239,251,.80)!important}
+html.mygo-stage .footer{color:rgba(200,220,238,.52)!important}
+html.mygo-stage .toast{background:rgba(7,20,34,.92)!important;border:1px solid rgba(165,205,240,.22)!important;color:#F1F7FE!important}
+html.mygo-stage .back-top{border-radius:10px!important;background:rgba(9,25,43,.78)!important;border:1px solid rgba(165,205,240,.28)!important;color:#F1F7FE!important;box-shadow:none!important;backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important}
+html.mygo-stage .back-top:hover{background:#7CC4F2!important;border-color:#7CC4F2!important;color:#06131D!important}
+@media (max-width:720px){
+  html.mygo-stage .view-tools{padding:8px 9px!important}
+  html.mygo-stage .jumpdeck{padding:8px 9px!important}
+}
+
+/* 全站舞台修正：壁纸透出 / 首页地图 / 题目区标题头 / 步骤说明 */
+html.mygo-stage body{background:transparent!important}
+html.mygo-stage .ep-map{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;box-shadow:none!important;color:#F1F7FE!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage .ep-map summary{color:rgba(226,239,251,.86)!important}
+html.mygo-stage .ep-map summary::before{color:#6FB7FF!important}
+html.mygo-stage .ep-group-title{color:rgba(200,220,238,.60)!important}
+html.mygo-stage .ep-links a{background:rgba(255,255,255,.06)!important;border-color:rgba(180,214,242,.15)!important;color:#E6F1FD!important}
+html.mygo-stage .ep-links a:hover{background:rgba(111,183,255,.20)!important;color:#fff!important}
+html.mygo-stage .hero-side,html.mygo-stage .note-card{background:transparent!important;border:0!important;box-shadow:none!important}
+html.mygo-stage .note-card{padding:0!important}
+html.mygo-stage .note-title{color:#F1F7FE!important;border-bottom-color:rgba(180,214,242,.15)!important}
+html.mygo-stage .note-steps li{color:rgba(226,239,251,.82)!important}
+html.mygo-stage .note-steps b{color:#F1F7FE!important}
+html.mygo-stage .note-steps li::before{color:#F1F7FE!important;border-color:rgba(165,205,240,.38)!important;background:rgba(9,25,43,.40)!important}
+html.mygo-stage #problemsView .view-head{background:rgba(9,25,43,.68)!important;border:1px solid rgba(165,205,240,.18)!important;box-shadow:none!important;backdrop-filter:blur(18px) saturate(1.25)!important;-webkit-backdrop-filter:blur(18px) saturate(1.25)!important}
+html.mygo-stage #problemsView .view-head h2{color:#F1F7FE!important}
+html.mygo-stage #problemsView .view-head p{color:rgba(226,239,251,.78)!important}
+html.mygo-stage #problemsView .view-head-kicker{color:#9bd7ff!important}
+html.mygo-stage #problemsView .pm-top{color:rgba(226,239,251,.78)!important}
+html.mygo-stage #problemsView .pm-bar{background:rgba(255,255,255,.12)!important}
+html.mygo-stage #problemsView .pm-bar i{background:linear-gradient(90deg,#6FB7FF,#E86C9C)!important}
+html.mygo-stage .hero .note-card{background:transparent!important}
 </style>
 </head>
 <body>
@@ -6079,7 +6299,7 @@ try{ jumpCollapsed = localStorage.getItem(JUMP_KEY) === "1"; }catch(err){}
 /* 壁纸：auto 时按视图自动换图，手动选择后固定 */
 const WALL_KEY = "pengc_c_wall_v1";
 const WALLS = ["snail","orange","azure","caramel","sakura","feather"];
-const VIEW_WALL = {knowledge:"snail", problems:"orange", exam:"azure"};
+const VIEW_WALL = {knowledge:"azure", problems:"azure", exam:"azure"};
 let wallPref = "auto";
 try{ const w = localStorage.getItem(WALL_KEY); if(w === "auto" || WALLS.includes(w)) wallPref = w; }catch(err){}
 function applyWall(){
@@ -8682,9 +8902,8 @@ function renderProgCard(p, idx){
   </article>`;
 }
 function syncMygoStage(){
-  /* 真题区 · 非选择题：切到 MyGO 蓝调时刻舞台（仿 soyorin MyGO look） */
-  const on = mode === "exam" && examType !== "choice";
-  document.documentElement.classList.toggle("mygo-stage", on);
+  /* 全站统一使用 MyGO 蓝调时刻舞台（程序阅读题同款） */
+  document.documentElement.classList.add("mygo-stage");
 }
 function renderWrittenPane(){
   const box = document.getElementById("examWrittenPane");
