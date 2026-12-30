@@ -327,3 +327,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 #main .bar{background:rgba(255,255,255,.15)!important;height:5px!important;border-radius:99px!important}
 #main .bar b{background:linear-gradient(90deg,#6FB7FF,#E86C9C)!important;border-radius:99px!important}
 .search-empty .btn{color:#9bd7ff!important}
+
+
+/* 手机端背景：雪景红伞 */
+@media(max-width:720px){
+  body{background:linear-gradient(180deg,rgba(8,25,45,.26) 0px,rgba(8,24,43,.48) 180px,rgba(6,18,34,.72) 420px,rgba(5,14,28,.84) 100%),url("../assets/bg/bg-snow-umbrella.webp") 50% 31%/cover fixed no-repeat!important;background-color:#071422!important}
+}
